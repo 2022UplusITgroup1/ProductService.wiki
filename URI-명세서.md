@@ -6,3 +6,4 @@
 | GET    | /product/plan                 | 요금제 리스트 조회                  |
 | GET    | /product/detail               | 모바일상품 상세 조회                |
 | POST   | /product/compare              | 모바일상품 비교 조회                |
+| GET    | /product/recent               | 최근 본 상품 조회                |
