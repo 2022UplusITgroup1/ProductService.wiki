@@ -9,3 +9,4 @@
 | GET    | /product/detail               | 모바일상품 상세 조회                |
 | GET    | /product/5g-phone             | 5g 모바일상품 조건 조회             |
 | GET    | /product/4g-phone             | 4g 모바일상품 조건 조회             |
+| GET    | /product/compare              | 모바일상품 비교 조회                |
