@@ -9,3 +9,4 @@
 | GET    | /product/recent               | 최근 본 상품 전체 조회                |
 | PUT    | /product/sales                | 상품 판매량 증가                 |
 | GET    | /product/search               | 상품 검색어 조회                 |
+| GET    | /product/color                | 상품 색상 조회                 |
