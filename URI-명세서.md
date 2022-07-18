@@ -8,3 +8,4 @@
 | POST   | /product/compare              | 모바일상품 비교 조회                |
 | GET    | /product/recent               | 최근 본 상품 전체 조회                |
 | PUT    | /product/sales                | 상품 판매량 증가                 |
+| GET    | /product/search               | 상품 검색어 조회                 |
